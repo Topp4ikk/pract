@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MGE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+    <link rel="stylesheet" href="ipad.css">
+</head>
+<body>
+    <header>
+        <div class="popup">
+        <a href="#">Главная</a>
+        <a id="show_add_photo" href="#">Фото</a>
+        <a href="#">Посты</a>
+        <a href="#">Личный Кабинет</a>
+        </div>
+        <div class="mobile_icon">
+            <img src="free-icon-hamburger.png">
+        </div>
+    </header>
+    <h1>Галерея</h1>
+    <div id="grid">
+        <div class="photo">
+            <img src="https://i.ytimg.com/vi/ja6oQ8KA7KU/maxresdefault.jpg">
+            <p>Фоточка №1</p>
+        </div>
+        <div class="photo">
+            <img src="https://i.ytimg.com/vi/HTvUNl--RYE/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgTyhGMA8=&rs=AOn4CLBhYIquDZVPvEXs969HAjUrKDxQ7w">
+            <p>Фоточка №2</p>
+        </div>
+        <div class="photo">
+            <img src="https://i.ytimg.com/vi/F_TiirmI8OI/maxresdefault.jpg">
+            <p>Фоточка №3</p>
+        </div>
+        <div class="photo">
+            <img src="https://i.ytimg.com/vi/G6zfTIxz1Hc/maxresdefault.jpg">
+            <p>Фоточка №4</p>
+
+        </div>
+    </div>
+    <div id="add_new_photo">
+        <div>
+            <input id="new_photo_src" type="text" placeholder="Картинка">
+            <input id="new_photo_text" type="text" placeholder="Подпись">
+            <button id="add_photo">Добавить</button>
+            <button id="cancel">Отмена</button>
+        </div>
+    </div>
+
+    <div id="popup_photo">
+        <img src="">
+    </div>
+   
+    <script src="script.js"></script>
+</body>
+</html>
